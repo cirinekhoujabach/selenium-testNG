@@ -27,8 +27,10 @@ public class BasePage {
 
 		} else if (browser.equals("firefox")) {
 			driver = new FirefoxDriver();
+			
 		} else if (browser.equals("edge")) {
 			driver = new EdgeDriver();
+			
 		} else {
 			System.out.println("browser does not exist");
 		}
